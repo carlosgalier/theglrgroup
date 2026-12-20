@@ -51,6 +51,14 @@ header{position:sticky;top:calc(env(safe-area-inset-top,0px) + 14px);z-index:30;
 .nav .btn{min-height:42px;padding:0 20px;font-size:14px}
 @media (max-width:860px){.nav ul{display:none}}
 
+/* language switch */
+.lang{display:flex;gap:2px;margin-left:auto}
+.lang a{display:grid;place-items:center;min-width:36px;min-height:42px;border-radius:999px;text-decoration:none;color:var(--muted);font-size:13.5px;font-weight:600;transition:color .2s,background .2s}
+.lang a:hover{color:var(--fg)}
+.lang a[aria-current]{color:var(--fg);background:var(--surface-2)}
+@media (min-width:861px){.nav ul{margin-inline:auto}.lang{margin-left:0}}
+@media (max-width:400px){.nav{gap:8px}.lang{gap:0}.lang a{min-width:32px;font-size:13px}}
+
 /* hero */
 .hero{position:relative;margin-top:-78px;padding-top:190px;padding-bottom:40px}
 .aurora{position:absolute;inset:-10% 0 auto 0;height:820px;pointer-events:none;overflow:hidden;z-index:0}
